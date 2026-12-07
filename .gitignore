@@ -1,0 +1,30 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Flask
+instance/
+
+# Editor files
+.vscode/
+.idea/
+
+# User uploads
+static/uploads/
